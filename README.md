@@ -62,9 +62,9 @@
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by ⭐ stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by ⭐ GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| ⭐ Stars | 📦 Project | 📄 License | 🎯 Purpose Support | 📝 Description |
+| ⭐ GitHub_Stars | 📦 Project | 📄 License | 🎯 Purpose Support | 📝 Description |
 |---------|------------|------------|---------------------|----------------|
 | [<img src="https://img.shields.io/github/stars/clawvisor/clawvisor?style=social&label=Star&color=white" alt="clawvisor stars"/>](https://github.com/clawvisor/clawvisor/stargazers) | **[clawvisor](https://github.com/clawvisor/clawvisor)** | NOASSERTION | **Native (API Gateway)** | API gateway for purpose-based authorization for AI agents. Human approval for tasks, AI-native enforcement for agents. |
 | [<img src="https://img.shields.io/github/stars/mkbhardwas12/purposemesh?style=social&label=Star&color=white" alt="purposemesh stars"/>](https://github.com/mkbhardwas12/purposemesh/stargazers) | **[purposemesh](https://github.com/mkbhardwas12/purposemesh)** | Apache-2.0 | **Native (Reference)** | Purpose-bound authorization reference: RBAC+ABAC+ReBAC, row/field controls, fidelity gates, lifecycle governance. Tested 100K synthetic-data path. |
@@ -95,7 +95,7 @@
 
 1. **Fork** the repo 🍴
 2. **Add/edit entries** in `README.md` (follow existing format) ✏️
-3. **Include:** name, link, 1–2 sentence description, SaaS vs open-source, pricing/free tier, stars (for OSS) 📋
+3. **Include:** name, link, 1–2 sentence description, SaaS vs open-source, pricing/free tier, GitHub_Stars (for OSS) 📋
 4. **Submit PR** with a short explanation 🚀
 
 ⭐ **Star the repo** if you find it useful!
