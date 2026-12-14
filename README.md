@@ -10,6 +10,7 @@
 <a href="https://github.com/ishandutta2007/Awesome-Purpose-Based-Access-Control-PBAC/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Purpose-Based-Access-Control-PBAC?style=flat-square&color=green" alt="License"/></a>
 <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github" alt="PRs Welcome"/>
 <img src="https://img.shields.io/badge/Last%20Updated-March%202026-blue?style=flat-square" alt="Last Updated"/>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -108,6 +109,29 @@
 - **Open-source purpose enforcement is early-stage:** **moriti** is the only project that enforces purpose necessity as a guard that restricts data use beyond access—but it is v0.1.0 and targeted at AI agent workflows, not general enterprise data governance. 🌱
 - **Palantir PBAC is platform-locked:** Its purpose-based access controls are integrated into Palantir Foundry; adoption requires deploying the platform. 🔒
 - **Licensing varies:** Cerbos PDP, Permit Edge PDP, SpiceDB, Oso, OPA, Cedar, moriti, open-privacy-protocol, purposemesh are **Apache 2.0**. privacy-engineering, privacy-engineering-controls-lab, PONS 402, pbac-rag are **MIT**. clawvisor has **NOASSERTION**. Commercial control planes (Cerbos Hub, Permit Cloud, AuthZed Cloud, Oso Cloud, Styra DAS) are proprietary. ⚖️
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Purpose-Based-Access-Control-PBAC&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Purpose-Based-Access-Control-PBAC&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Purpose-Based-Access-Control-PBAC&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Purpose-Based-Access-Control-PBAC&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own curated list
+- 🔗 **Sharing** with colleagues and peers
+- 💡 **Contributing** new entries via PR
+- ☕ **Buying a coffee** / sponsoring the maintainer
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-%E2%98%95-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor"/></a>
+
+> **Thank you** for your support! Every star, fork, share, and contribution helps make this resource better for the entire community. 🙏
 
 ---
 
